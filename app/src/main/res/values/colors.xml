@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Obsidian Minimalist Palette (Zero Funky Colors) -->
+    <color name="apple_canvas">#F9F9FB</color>
+    <color name="apple_card_bg">#FFFFFF</color>
+    <color name="apple_card_border">#E4E4E7</color>
+    <color name="apple_card_border_subtle">#F4F4F5</color>
+    
+    <!-- Obsidian Monochromatic Accents -->
+    <color name="apple_blue">#18181B</color>
+    <color name="apple_blue_subtle">#F4F4F5</color>
+    <color name="apple_blue_text">#18181B</color>
+    
+    <color name="apple_purple">#18181B</color>
+    <color name="apple_purple_subtle">#F4F4F5</color>
+    <color name="apple_purple_glow">#1A18181B</color>
+    
+    <color name="apple_orange">#27272A</color>
+    <color name="apple_orange_subtle">#F4F4F5</color>
+    
+    <color name="apple_green">#27272A</color>
+    <color name="apple_green_subtle">#F4F4F5</color>
+    
+    <color name="apple_red">#71717A</color>
+    <color name="apple_red_subtle">#F4F4F5</color>
+
+    <color name="apple_yellow">#27272A</color>
+    <color name="apple_yellow_subtle">#F4F4F5</color>
+
+    <!-- Obsidian Typography Hierarchy -->
+    <color name="text_primary">#09090B</color>
+    <color name="text_secondary">#71717A</color>
+    <color name="text_tertiary">#A1A1AA</color>
+    <color name="text_quaternary">#D4D4D8</color>
+</resources>

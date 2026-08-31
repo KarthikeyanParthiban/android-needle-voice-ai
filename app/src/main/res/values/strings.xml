@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Needle Intelligence</string>
+    <string name="siri_title">Apple Intelligence</string>
+    <string name="siri_sub">45M Needle 2 On-Device Neural Engine</string>
+    <string name="spotlight_hint">Ask Siri anything or command device...</string>
+    <string name="torch_label">Flashlight</string>
+    <string name="volume_label">Master Volume</string>
+    <string name="dnd_label">Do Not Disturb</string>
+    <string name="brightness_label">Screen Brightness</string>
+</resources>

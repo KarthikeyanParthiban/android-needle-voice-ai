@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.NeedleVoiceAI" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/apple_canvas</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/apple_canvas</item>
+        <item name="colorPrimary">@color/apple_blue</item>
+        <item name="colorSecondary">@color/apple_purple</item>
+    </style>
+</resources>
